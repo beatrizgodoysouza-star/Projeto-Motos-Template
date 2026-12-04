@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VOLT ELECTRIC | Entrada para manutenção</title>
+  <link rel="stylesheet" href="../styles/manutencao.css" />
+</head>
+
+<body>
+  <header class="cabecalho">
+    <a class="logo" href="landing-page.html" aria-label="VOLT ELECTRIC - Página inicial">
+      <span class="logo-principal">VOLT<span class="ponto">.</span></span>
+      <span class="logo-secundario">ELECTRIC</span>
+    </a>
+
+    <a class="link-voltar" href="landing-page.html">Voltar ao início</a>
+  </header>
+
+  <main class="principal">
+    <section class="introducao">
+      <p class="etiqueta">ASSISTÊNCIA VOLT ELECTRIC</p>
+      <h1>Entrada para manutenção</h1>
+      <p>
+        Preencha as informações abaixo para registrar a entrada da moto no
+        sistema.
+      </p>
+    </section>
+
+    <section class="area-formulario">
+      <form action="http://localhost:3000/manutencao" method="post">
+        <div class="campo">
+          <label for="">Nome</label>
+          <input type="text" id="nome" name="nome" placeholder="Digite seu nome completo">
+        </div>
+
+        <div class="campo">
+          <label for="email">Email</label>
+          <input type="text" id="email" name="email" placeholder="josephina@email.com" required>
+        </div>
+
+        <div class=" campo">
+          <label for="">Telefone</label>
+          <input type="text" id="telefone" name="telefone" placeholder="ex: 1199999999" required>
+        </div>
+
+        <div class="campo">
+          <label fot="">Modelos disponíveis</label>
+          <select name="modelo da moto" id="modelo da moto" required>
+            <option value="" disabled selected>Escolha um modelo</option>
+            <option value="Santa-Rita">Volt S1</option>
+            <option value="Porto">Volt Urban</option>
+            <option value="Porto">Volt Pro</option>
+
+          </select>
+        </div>
+
+        <div class="campo">
+          <label for="">Tipo de manutenção:</label>
+          <div class="opcao">
+            <input type="radio" id=revisao name="manutencao" value="revisao">
+            <label for="manutencao">Revisão</label>
+            <input type="radio" id="conserto" name="manutencao" value="conserto">
+            <label for="manutencao">Conserto</label>
+          </div>
+        </div>
+
+        <div class="campo">
+          <label for="data">Data de entrega </label>
+          <input type="date" id="data" name=data_entrega>
+        </div>
+
+        <div class="campo">
+          <label for="textao">Descrição do problema</label>
+          <textarea name="descricao" id="textao" rows="3" cols="42" placeholder="Descreva seu problema">
+        </textarea>
+        </div>
+
+        <button type="submit">Enviar Reclamação</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <p>VOLT<span class="ponto">.</span> ELECTRIC</p>
+    <p>O futuro da mobilidade começa aqui.</p>
+  </footer>
+</body>
+
+</html>
